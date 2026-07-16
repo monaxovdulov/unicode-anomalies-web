@@ -101,6 +101,16 @@ VITE_ENABLE_WEBGPU=1 pnpm dev:web
 
 Без обоих условий renderer создаёт явный `webgl2` context. WebGPU остаётся экспериментальным сравнительным режимом PixiJS.
 
+## Визуальные референсы
+
+Концепты будущей статичной локации «Пепельная низина» хранятся отдельно от production-ассетов:
+
+- [открыть папку со всеми картинками](docs/assets/visual-references/ashen-lowland/);
+- [первая версия — четыре направления](docs/assets/visual-references/ashen-lowland/ashen-lowland-moodboard-v1.png);
+- [вторая версия — выбранная композиция](docs/assets/visual-references/ashen-lowland/ashen-lowland-direction-v2.png).
+
+Картинки используются только как визуальные ориентиры. Итоговая сцена должна собираться кодом из утверждённых 20 глифов.
+
 ## Production-деплой
 
 Постоянный публичный адрес проекта:
