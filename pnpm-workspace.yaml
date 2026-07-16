@@ -1,0 +1,8 @@
+packages:
+  - apps/*
+  - packages/*
+
+onlyBuiltDependencies:
+  - "@pixi/msdf-bmfont-xml"
+  - esbuild
+  - sharp

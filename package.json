@@ -1,0 +1,36 @@
+{
+  "name": "unicode-anomalies-web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.27.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail --names web,server --prefix-colors cyan,magenta \"pnpm --filter @ufffd/web dev\" \"pnpm --filter @ufffd/server dev\"",
+    "dev:web": "pnpm --filter @ufffd/web dev",
+    "dev:server": "pnpm --filter @ufffd/server dev",
+    "storybook": "pnpm --filter @ufffd/web storybook",
+    "atlas:generate": "pnpm --filter @ufffd/web atlas:generate",
+    "build": "pnpm atlas:generate && pnpm -r --if-present build && pnpm --filter @ufffd/web build:storybook",
+    "typecheck": "tsc -b --pretty",
+    "lint": "pnpm typecheck",
+    "test": "vitest run",
+    "test:unit": "vitest run",
+    "test:browser": "xvfb-run -a playwright test",
+    "test:visual": "playwright test tests/visual --project=chromium",
+    "test:e2e": "xvfb-run -a playwright test tests/e2e",
+    "test:update-snapshots": "playwright test tests/visual --project=chromium --update-snapshots"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1",
+    "@types/node": "24.10.1",
+    "@types/pngjs": "6.0.5",
+    "concurrently": "10.0.3",
+    "pngjs": "7.0.0",
+    "tsx": "4.21.0",
+    "typescript": "7.0.2",
+    "vitest": "4.1.10"
+  }
+}

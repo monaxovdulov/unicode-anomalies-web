@@ -1,0 +1,13 @@
+{
+  "glyphOutline": 1.5,
+  "emissiveThreshold": 0.12,
+  "bloomRadius": 10,
+  "bloomStrength": 0.72,
+  "lightFalloff": 0.78,
+  "parchmentNoise": 0.16,
+  "corruptionDisplacement": 3.5,
+  "particleLifetime": 920,
+  "particleSpeed": 0.085,
+  "cameraShake": 0.8,
+  "intentSpeed": 0.85
+}

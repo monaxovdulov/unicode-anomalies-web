@@ -1,0 +1,11 @@
+node_modules/
+dist/
+storybook-static/
+coverage/
+playwright-report/
+test-results/
+.assetpack/
+.atlas-work/
+*.tsbuildinfo
+.env
+.env.local

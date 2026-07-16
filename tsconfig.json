@@ -1,0 +1,9 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/glyph-catalog" },
+    { "path": "apps/server" },
+    { "path": "apps/web" },
+    { "path": "tests" }
+  ]
+}
