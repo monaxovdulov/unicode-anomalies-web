@@ -109,7 +109,8 @@ VITE_ENABLE_WEBGPU=1 pnpm dev:web
 - [первая версия — четыре направления](docs/assets/visual-references/ashen-lowland/ashen-lowland-moodboard-v1.png);
 - [вторая версия — выбранная композиция](docs/assets/visual-references/ashen-lowland/ashen-lowland-direction-v2.png);
 - [раунд 2 — шесть спокойных вариантов без визуального шума](docs/assets/visual-references/ashen-lowland/round-2/);
-- [раунд 3 — три направления в стиле ASCII-art](docs/assets/visual-references/ashen-lowland/round-3-ascii/).
+- [раунд 3 — три направления в стиле ASCII-art](docs/assets/visual-references/ashen-lowland/round-3-ascii/);
+- [раунд 4 — четыре варианта чистого терминального стиля](docs/assets/visual-references/ashen-lowland/round-4-terminal-variants/).
 
 Картинки используются только как визуальные ориентиры. Итоговая сцена должна собираться кодом из утверждённых 20 глифов.
 
