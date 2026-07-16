@@ -21,6 +21,10 @@
     "test:browser": "xvfb-run -a playwright test",
     "test:visual": "playwright test tests/visual --project=chromium",
     "test:e2e": "xvfb-run -a playwright test tests/e2e",
+    "test:prod:smoke": "PLAYWRIGHT_BASE_URL=https://unicode-anomalies.apps.botops.ru xvfb-run -a playwright test tests/e2e/renderer.spec.ts --project=chromium",
+    "deploy:prod": "tsx scripts/deploy-prod.ts",
+    "deploy:prod:dry-run": "tsx scripts/deploy-prod.ts --dry-run",
+    "rollback:prod": "tsx scripts/rollback-prod.ts",
     "test:update-snapshots": "playwright test tests/visual --project=chromium --update-snapshots"
   },
   "devDependencies": {

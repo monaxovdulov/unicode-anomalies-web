@@ -1,5 +1,7 @@
 import { defineConfig, devices } from "@playwright/test";
 
+const externalBaseUrl = process.env.PLAYWRIGHT_BASE_URL;
+
 export default defineConfig({
   testDir: ".",
   testMatch: ["tests/**/*.spec.ts"],
@@ -9,7 +11,7 @@ export default defineConfig({
   workers: process.env.CI ? 1 : undefined,
   reporter: [["list"]],
   use: {
-    baseURL: "http://127.0.0.1:4187",
+    baseURL: externalBaseUrl ?? "http://127.0.0.1:4187",
     colorScheme: "dark",
     reducedMotion: "no-preference",
     trace: "retain-on-failure",
@@ -38,10 +40,12 @@ export default defineConfig({
     },
     { name: "webkit", use: { ...devices["Desktop Safari"] } }
   ],
-  webServer: {
-    command: "pnpm --filter @ufffd/web dev --host 127.0.0.1 --port 4187",
-    url: "http://127.0.0.1:4187/healthz.html",
-    reuseExistingServer: !process.env.CI,
-    timeout: 120000
-  }
+  ...(externalBaseUrl ? {} : {
+    webServer: {
+      command: "pnpm --filter @ufffd/web dev --host 127.0.0.1 --port 4187",
+      url: "http://127.0.0.1:4187/healthz.html",
+      reuseExistingServer: !process.env.CI,
+      timeout: 120000
+    }
+  })
 });
